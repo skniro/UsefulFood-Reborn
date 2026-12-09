@@ -10,6 +10,7 @@ import net.minecraft.util.Util;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.client.loading.ClientModLoader;
 
 import java.util.HashMap;
@@ -66,6 +67,6 @@ public class ModItemBlockRenderTypes {
 
 
     private static void checkClientLoading() {
-        Preconditions.checkState(ClientModLoader.areRegistriesLoaded(), "Render layers can only be set during client loading! This should ideally be done from `FMLClientSetupEvent`.");
+        Preconditions.checkState(FMLEnvironment.getDist().isClient(), "Render layers can only be set during client loading! This should ideally be done from `FMLClientSetupEvent`.");
     }
 }

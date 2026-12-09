@@ -102,7 +102,7 @@ public class UsefulFoodEnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(UsefulFoodItems.Sweet_Berries_Juice, "Sweet Berries Juice");
         translationBuilder.add(UsefulFoodItems.Chorus_Jelly, "Chorus Jelly");
         translationBuilder.add(UsefulFoodItems.Glow_Berries_Jelly, "Glow Berries Jelly");
-        translationBuilder.add(UsefulFoodItems.Sweet_Berries_Jelly, "Sweet Berries Jelly,");
+        translationBuilder.add(UsefulFoodItems.Sweet_Berries_Jelly, "Sweet Berries Jelly");
         translationBuilder.add(UsefulFoodItems.Chorus_Ice_Cream, "Chorus Ice Cream");
         translationBuilder.add(UsefulFoodItems.Glow_Berries_Ice_Cream, "Glow Berries Ice Cream");
         translationBuilder.add(UsefulFoodItems.Sweet_Berries_Ice_Cream, "Sweet Berries Ice Cream");

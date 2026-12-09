@@ -16,18 +16,18 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 public class UsefulFoodJamBlocks {
 
-    public static final Block GLASS_JAR = registerBlock("glass_jar", GlassJarBlock::new, (BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(SoundType.GLASS)), UsefulFood.UsefulFood_Group);
+    public static final Block GLASS_JAR = registerBlock("glass_jar", GlassJarBlock::new, (BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(BlockSoundSets.GLASS)), UsefulFood.UsefulFood_Group);
 
-    public static final Block Apple_JAM_JAR = registerBlock("apple_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.AppleJam, UsefulFoodJamBlocks.GLASS_JAR, JamType.APPLE),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(SoundType.GLASS)), UsefulFood.UsefulFood_Group);
-    public static final Block Melon_JAM_JAR = registerBlock("melon_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.MelonJam, UsefulFoodJamBlocks.GLASS_JAR, JamType.MELON),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(SoundType.GLASS)), UsefulFood.UsefulFood_Group);
-    public static final Block Chorus_JAM_JAR = registerBlock("chorus_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.Chorus_Jam, UsefulFoodJamBlocks.GLASS_JAR, JamType.CHORUS),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(SoundType.GLASS)), UsefulFood.UsefulFood_Group);
-    public static final Block Sweet_Berries_JAM_JAR = registerBlock("sweet_berries_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.Sweet_Berries_Jam, UsefulFoodJamBlocks.GLASS_JAR, JamType.Sweet_Berries),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(SoundType.GLASS)), UsefulFood.UsefulFood_Group);
-    public static final Block Glow_Berries_JAM_JAR = registerBlock("glow_berries_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.Glow_Berries_Jam, UsefulFoodJamBlocks.GLASS_JAR, JamType.Glow_Berries),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(SoundType.GLASS)), UsefulFood.UsefulFood_Group);
+    public static final Block Apple_JAM_JAR = registerBlock("apple_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.AppleJam, UsefulFoodJamBlocks.GLASS_JAR, JamType.APPLE),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(BlockSoundSets.GLASS)), UsefulFood.UsefulFood_Group);
+    public static final Block Melon_JAM_JAR = registerBlock("melon_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.MelonJam, UsefulFoodJamBlocks.GLASS_JAR, JamType.MELON),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(BlockSoundSets.GLASS)), UsefulFood.UsefulFood_Group);
+    public static final Block Chorus_JAM_JAR = registerBlock("chorus_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.Chorus_Jam, UsefulFoodJamBlocks.GLASS_JAR, JamType.CHORUS),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(BlockSoundSets.GLASS)), UsefulFood.UsefulFood_Group);
+    public static final Block Sweet_Berries_JAM_JAR = registerBlock("sweet_berries_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.Sweet_Berries_Jam, UsefulFoodJamBlocks.GLASS_JAR, JamType.Sweet_Berries),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(BlockSoundSets.GLASS)), UsefulFood.UsefulFood_Group);
+    public static final Block Glow_Berries_JAM_JAR = registerBlock("glow_berries_jam_jar", (settings)-> new JamJarBlock(settings, UsefulFoodItems.Glow_Berries_Jam, UsefulFoodJamBlocks.GLASS_JAR, JamType.Glow_Berries),(BlockBehaviour.Properties.of().noOcclusion().strength(0.3F).sound(BlockSoundSets.GLASS)), UsefulFood.UsefulFood_Group);
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties settings, ResourceKey<CreativeModeTab> tab) {
         Block block = (Block)factory.apply(settings.setId(keyOf(name)));

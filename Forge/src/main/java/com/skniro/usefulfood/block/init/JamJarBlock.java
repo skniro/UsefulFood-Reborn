@@ -84,7 +84,7 @@ public class JamJarBlock extends Block {
                 world.setBlock(pos, state.setValue(JAM_STAGE, stage - 1), 3);
             } else {
                 world.setBlock(pos, JamBlock.get().defaultBlockState(), 3);
-                world.playSound(null, pos, SoundEvents.GLASS_PLACE, SoundSource.BLOCKS, 0.5F, 1.2F);
+                world.playSound(null, pos, SoundEvents.GLASS.placeSound().get().value(), SoundSource.BLOCKS, 0.5F, 1.2F);
             }
             return InteractionResult.SUCCESS;
         }
@@ -97,7 +97,7 @@ public class JamJarBlock extends Block {
                 world.setBlock(pos, state.setValue(JAM_STAGE, stage - 1), 3);
             } else {
                 world.setBlock(pos, JamBlock.get().defaultBlockState(), 3);
-                world.playSound(null, pos, SoundEvents.GLASS_PLACE, SoundSource.BLOCKS, 0.5F, 1.2F);
+                world.playSound(null, pos, SoundEvents.GLASS.placeSound().get().value(), SoundSource.BLOCKS, 0.5F, 1.2F);
             }
             world.playSound(null, pos, SoundEvents.BOTTLE_FILL, SoundSource.PLAYERS, 0.8F, 1.0F);
             return InteractionResult.SUCCESS;

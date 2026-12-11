@@ -16,6 +16,6 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'Useful_Food-26.3'
-include("Fabric","Neoforge")
-//include("Fabric", "Forge", "Neoforge")
+rootProject.name = 'Useful_Food-26.4'
+//include("Fabric","Neoforge")
+include("Fabric", "Forge", "Neoforge")
